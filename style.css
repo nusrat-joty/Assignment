@@ -1,0 +1,19 @@
+body {
+    background-color: #f0f2f5;
+    padding: 15px;
+}
+
+.drink-card {
+    min-height: 190px;
+    border: 2px solid #e0e0e0;
+}
+
+.selected-item {
+    border-bottom: 1px solid #bbb;
+    padding: 8px 0;
+}
+
+.card-img {
+    height: 170px;
+    object-fit: cover;
+}
